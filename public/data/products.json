@@ -1,0 +1,1441 @@
+{
+  "config": {
+    "storeSlug": "duquinha_pizzaria",
+    "storeName": "Duquinha",
+    "storeTagline": "Pizzaria e Hamburgueria",
+    "description": "Pizzas artesanais, pizza meio a meio, hambúrgueres, batata frita e bebidas em Formosa/GO. Peça pelo nosso cardápio digital!",
+    "orderEmoji": "🍕",
+    "logo": "./images/logo.webp",
+    "address": "Av. Califórnia, 1155 - Jardim California, Formosa - GO, 73807-600",
+    "pickupAddress": "Av. Califórnia, 1155 - Jardim California, Formosa - GO, 73807-600",
+    "openingHoursDisplay": "Seg e Ter, Qui a Dom: 19h às 23h (Fechado na Quarta)",
+    "whatsapp": "5561995704531",
+    "whatsappDisplay": "(61) 99570-4531",
+    "deliveryFee": 5.0,
+    "deliveryTime": "40–55 min",
+    "pixKey": "(61) 99570-4531",
+    "pixName": "Duquinha Pizzaria e Hamburgueria",
+    "primaryColor": "#ea580c",
+    "instagram": "https://www.instagram.com/duquinhapizzaria/",
+    "facebook": "#",
+    "openingHours": {
+      "enabled": true,
+      "timezone": "America/Sao_Paulo",
+      "allowOrdersWhenClosed": false,
+      "closedMessage": "Estamos fechados no momento! Atendemos de segunda a terça e de quinta a domingo, das 19h às 23h (fechado na quarta-feira).",
+      "schedule": {
+        "0": {
+          "open": "19:00",
+          "close": "23:00"
+        },
+        "1": {
+          "open": "19:00",
+          "close": "23:00"
+        },
+        "2": {
+          "open": "19:00",
+          "close": "23:00"
+        },
+        "3": null,
+        "4": {
+          "open": "19:00",
+          "close": "23:00"
+        },
+        "5": {
+          "open": "19:00",
+          "close": "23:00"
+        },
+        "6": {
+          "open": "19:00",
+          "close": "23:00"
+        }
+      }
+    }
+  },
+  "heroSlides": [
+    {
+      "id": 1,
+      "badge": "",
+      "title": "A Pizza Mais Caprichada da Cidade",
+      "subtitle": "",
+      "ctaText": "Ver Pizzas • A partir de R$ 38,00",
+      "actionType": "category",
+      "actionTarget": "pizzas",
+      "desktopImage": "/images/hero-1.webp",
+      "mobileImage": "/images/hero-1.webp",
+      "ctaOnly": true
+    },
+    {
+      "id": 2,
+      "badge": "",
+      "title": "Se o pedido atrasar, é porque o queijo ainda está derretendo.",
+      "subtitle": "",
+      "ctaText": "Ver Hambúrgueres",
+      "actionType": "category",
+      "actionTarget": "hamburgueres",
+      "desktopImage": "/images/hero-2.webp",
+      "mobileImage": "/images/hero-2.webp",
+      "ctaOnly": true
+    },
+    {
+      "id": 3,
+      "badge": "",
+      "title": "A melhor batata que você vai comer na sua vida.",
+      "subtitle": "",
+      "ctaText": "Ver Batatas",
+      "actionType": "category",
+      "actionTarget": "batatas",
+      "desktopImage": "/images/hero-3.webp",
+      "mobileImage": "/images/hero-3.webp",
+      "ctaOnly": true
+    }
+  ],
+  "sizes": {
+    "pequena": {
+      "sigla": "Peq",
+      "nome": "PEQUENA (4 Fatias)"
+    },
+    "media": {
+      "sigla": "Med",
+      "nome": "MÉDIA (6 Fatias)"
+    },
+    "grande": {
+      "sigla": "Gde",
+      "nome": "GRANDE (8 Fatias)"
+    }
+  },
+  "borders": [],
+  "categories": [
+    {
+      "id": "pizzas",
+      "name": "Pizza",
+      "icon": "🍕"
+    },
+    {
+      "id": "hamburgueres",
+      "name": "Hambúrguer",
+      "icon": "🍔"
+    },
+    {
+      "id": "batatas",
+      "name": "Batata Frita",
+      "icon": "🍟"
+    },
+    {
+      "id": "bebidas",
+      "name": "Bebidas",
+      "icon": "🥤"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "Pizza Muçarela",
+      "category": "pizzas",
+      "description": "Molho de tomate, duas camadas de muçarela, tomate e orégano.",
+      "price": 38.0,
+      "prices": {
+        "pequena": 38.0,
+        "media": 42.0,
+        "grande": 52.0
+      },
+      "image": "/images/pizza001.svg",
+      "badge": "Clássica",
+      "addons": []
+    },
+    {
+      "id": 2,
+      "name": "Pizza Marguerita",
+      "category": "pizzas",
+      "description": "Molho de tomate, muçarela, manjericão, tomate e orégano.",
+      "price": 38.0,
+      "prices": {
+        "pequena": 38.0,
+        "media": 42.0,
+        "grande": 52.0
+      },
+      "image": "/images/pizza004.svg",
+      "badge": "Clássica",
+      "addons": []
+    },
+    {
+      "id": 3,
+      "name": "Pizza Presunto",
+      "category": "pizzas",
+      "description": "Molho de tomate, presunto, muçarela, tomate e cobertura de muçarela.",
+      "price": 38.0,
+      "prices": {
+        "pequena": 38.0,
+        "media": 42.0,
+        "grande": 52.0
+      },
+      "image": "/images/pizza005.svg",
+      "badge": "",
+      "addons": []
+    },
+    {
+      "id": 4,
+      "name": "Pizza Milho ao Creme",
+      "category": "pizzas",
+      "description": "Molho de tomate, muçarela, catupiry, milho e orégano.",
+      "price": 38.0,
+      "prices": {
+        "pequena": 38.0,
+        "media": 42.0,
+        "grande": 52.0
+      },
+      "image": "/images/pizza001.svg",
+      "badge": "",
+      "addons": []
+    },
+    {
+      "id": 5,
+      "name": "Pizza Calabresa",
+      "category": "pizzas",
+      "description": "Molho de tomate, muçarela, calabresa, cebola e orégano.",
+      "price": 40.0,
+      "prices": {
+        "pequena": 40.0,
+        "media": 45.0,
+        "grande": 58.0
+      },
+      "image": "/images/pizza002.svg",
+      "badge": "Mais Pedida",
+      "addons": []
+    },
+    {
+      "id": 6,
+      "name": "Pizza Calabresa Especial",
+      "category": "pizzas",
+      "description": "Molho de tomate apimentado, muçarela, calabresa, tomate e orégano.",
+      "price": 40.0,
+      "prices": {
+        "pequena": 40.0,
+        "media": 45.0,
+        "grande": 58.0
+      },
+      "image": "/images/pizza006.svg",
+      "badge": "",
+      "addons": []
+    },
+    {
+      "id": 7,
+      "name": "Pizza Calabresa Caprichada",
+      "category": "pizzas",
+      "description": "Molho de tomate, muçarela, calabresa, catupiry, cebola e orégano.",
+      "price": 40.0,
+      "prices": {
+        "pequena": 40.0,
+        "media": 45.0,
+        "grande": 58.0
+      },
+      "image": "/images/pizza002.svg",
+      "badge": "",
+      "addons": []
+    },
+    {
+      "id": 8,
+      "name": "Pizza Bacon",
+      "category": "pizzas",
+      "description": "Molho de tomate, muçarela, tomate, bacon e orégano.",
+      "price": 40.0,
+      "prices": {
+        "pequena": 40.0,
+        "media": 45.0,
+        "grande": 58.0
+      },
+      "image": "/images/pizza008.svg",
+      "badge": "",
+      "addons": []
+    },
+    {
+      "id": 9,
+      "name": "Pizza Portuguesa",
+      "category": "pizzas",
+      "description": "Molho de tomate, muçarela, presunto, ovo, pimentão, cebola e orégano.",
+      "price": 40.0,
+      "prices": {
+        "pequena": 40.0,
+        "media": 45.0,
+        "grande": 58.0
+      },
+      "image": "/images/pizza005.svg",
+      "badge": "Tradicional",
+      "addons": []
+    },
+    {
+      "id": 10,
+      "name": "Pizza Frango com Milho",
+      "category": "pizzas",
+      "description": "Molho de tomate, muçarela, frango, milho e orégano.",
+      "price": 40.0,
+      "prices": {
+        "pequena": 40.0,
+        "media": 45.0,
+        "grande": 58.0
+      },
+      "image": "/images/pizza003.svg",
+      "badge": "",
+      "addons": []
+    },
+    {
+      "id": 11,
+      "name": "Pizza Frango com Catupiry",
+      "category": "pizzas",
+      "description": "Molho de tomate, muçarela, frango, catupiry e orégano.",
+      "price": 40.0,
+      "prices": {
+        "pequena": 40.0,
+        "media": 45.0,
+        "grande": 58.0
+      },
+      "image": "/images/pizza003.svg",
+      "badge": "Mais Pedida",
+      "addons": []
+    },
+    {
+      "id": 12,
+      "name": "Pizza Frango ao Creme de Leite",
+      "category": "pizzas",
+      "description": "Molho de tomate, muçarela, frango ao creme de leite e orégano.",
+      "price": 40.0,
+      "prices": {
+        "pequena": 40.0,
+        "media": 45.0,
+        "grande": 58.0
+      },
+      "image": "/images/pizza003.svg",
+      "badge": "",
+      "addons": []
+    },
+    {
+      "id": 13,
+      "name": "Pizza Frango com Cheddar",
+      "category": "pizzas",
+      "description": "Molho de tomate, muçarela, frango com cheddar e orégano.",
+      "price": 40.0,
+      "prices": {
+        "pequena": 40.0,
+        "media": 45.0,
+        "grande": 58.0
+      },
+      "image": "/images/pizza003.svg",
+      "badge": "",
+      "addons": []
+    },
+    {
+      "id": 14,
+      "name": "Pizza Lombo ao Creme",
+      "category": "pizzas",
+      "description": "Molho de tomate, muçarela, lombo ao creme e orégano.",
+      "price": 42.0,
+      "prices": {
+        "pequena": 42.0,
+        "media": 48.0,
+        "grande": 60.0
+      },
+      "image": "/images/pizza005.svg",
+      "badge": "",
+      "addons": []
+    },
+    {
+      "id": 15,
+      "name": "Pizza Lombo Provolone",
+      "category": "pizzas",
+      "description": "Molho de tomate, muçarela, lombo, provolone e orégano.",
+      "price": 42.0,
+      "prices": {
+        "pequena": 42.0,
+        "media": 48.0,
+        "grande": 60.0
+      },
+      "image": "/images/pizza007.svg",
+      "badge": "",
+      "addons": []
+    },
+    {
+      "id": 16,
+      "name": "Pizza Lombo Catupiry",
+      "category": "pizzas",
+      "description": "Molho de tomate, muçarela, lombo, catupiry e orégano.",
+      "price": 42.0,
+      "prices": {
+        "pequena": 42.0,
+        "media": 48.0,
+        "grande": 60.0
+      },
+      "image": "/images/pizza005.svg",
+      "badge": "",
+      "addons": []
+    },
+    {
+      "id": 17,
+      "name": "Pizza À Moda da Casa",
+      "category": "pizzas",
+      "description": "Molho de tomate, muçarela, calabresa, bacon, milho, catupiry, cebola e orégano.",
+      "price": 42.0,
+      "prices": {
+        "pequena": 42.0,
+        "media": 48.0,
+        "grande": 60.0
+      },
+      "image": "/images/pizza008.svg",
+      "badge": "Especial da Casa",
+      "addons": []
+    },
+    {
+      "id": 18,
+      "name": "Pizza Baiana",
+      "category": "pizzas",
+      "description": "Molho de tomate apimentado, cobertura de muçarela, ovo, ervilha, bacon, presunto e orégano.",
+      "price": 42.0,
+      "prices": {
+        "pequena": 42.0,
+        "media": 48.0,
+        "grande": 60.0
+      },
+      "image": "/images/pizza006.svg",
+      "badge": "",
+      "addons": []
+    },
+    {
+      "id": 19,
+      "name": "Pizza Strogonoff de Frango",
+      "category": "pizzas",
+      "description": "Molho de tomate, muçarela, strogonoff de frango, batata palha e orégano.",
+      "price": 42.0,
+      "prices": {
+        "pequena": 42.0,
+        "media": 48.0,
+        "grande": 60.0
+      },
+      "image": "/images/pizza003.svg",
+      "badge": "",
+      "addons": []
+    },
+    {
+      "id": 20,
+      "name": "Pizza Quatro Queijos",
+      "category": "pizzas",
+      "description": "Molho de tomate, muçarela, catupiry, provolone, gorgonzola e orégano.",
+      "price": 42.0,
+      "prices": {
+        "pequena": 42.0,
+        "media": 48.0,
+        "grande": 60.0
+      },
+      "image": "/images/pizza007.svg",
+      "badge": "Especial",
+      "addons": []
+    },
+    {
+      "id": 21,
+      "name": "Pizza Atum",
+      "category": "pizzas",
+      "description": "Molho de tomate, muçarela, atum, tomate, cebola e orégano.",
+      "price": 42.0,
+      "prices": {
+        "pequena": 42.0,
+        "media": 48.0,
+        "grande": 60.0
+      },
+      "image": "/images/pizza005.svg",
+      "badge": "",
+      "addons": []
+    },
+    {
+      "id": 22,
+      "name": "Pizza Sardinha",
+      "category": "pizzas",
+      "description": "Molho de tomate, muçarela, sardinha, tomate, cebola e orégano.",
+      "price": 42.0,
+      "prices": {
+        "pequena": 42.0,
+        "media": 48.0,
+        "grande": 60.0
+      },
+      "image": "/images/pizza005.svg",
+      "badge": "",
+      "addons": []
+    },
+    {
+      "id": 23,
+      "name": "Pizza Rúcula com Tomate Seco",
+      "category": "pizzas",
+      "description": "Molho de tomate, muçarela, tomate seco, rúcula e orégano.",
+      "price": 42.0,
+      "prices": {
+        "pequena": 42.0,
+        "media": 48.0,
+        "grande": 60.0
+      },
+      "image": "/images/pizza004.svg",
+      "badge": "",
+      "addons": []
+    },
+    {
+      "id": 24,
+      "name": "Pizza Cuiabana",
+      "category": "pizzas",
+      "description": "Molho de tomate, muçarela, carne de sol temperada com abóbora e orégano.",
+      "price": 48.0,
+      "prices": {
+        "pequena": 48.0,
+        "media": 52.0,
+        "grande": 65.0
+      },
+      "image": "/images/pizza008.svg",
+      "badge": "Especial",
+      "addons": []
+    },
+    {
+      "id": 25,
+      "name": "Pizza Gaúcha",
+      "category": "pizzas",
+      "description": "Molho de tomate, carne seca temperada ao cheiro-verde, catupiry, cobertura de muçarela e orégano.",
+      "price": 48.0,
+      "prices": {
+        "pequena": 48.0,
+        "media": 52.0,
+        "grande": 65.0
+      },
+      "image": "/images/pizza008.svg",
+      "badge": "Especial",
+      "addons": []
+    },
+    {
+      "id": 26,
+      "name": "Pizza Corumbaense",
+      "category": "pizzas",
+      "description": "Molho de tomate, cobertura com muçarela, banana-da-terra frita, carne de sol, catupiry e orégano.",
+      "price": 48.0,
+      "prices": {
+        "pequena": 48.0,
+        "media": 52.0,
+        "grande": 65.0
+      },
+      "image": "/images/pizza008.svg",
+      "badge": "Especial",
+      "addons": []
+    },
+    {
+      "id": 27,
+      "name": "Pizza Carne Seca",
+      "category": "pizzas",
+      "description": "Molho de tomate, muçarela, carne seca, tomate, cebola e orégano.",
+      "price": 48.0,
+      "prices": {
+        "pequena": 48.0,
+        "media": 52.0,
+        "grande": 65.0
+      },
+      "image": "/images/pizza008.svg",
+      "badge": "Especial",
+      "addons": []
+    },
+    {
+      "id": 28,
+      "name": "Pizza Pantaneira",
+      "category": "pizzas",
+      "description": "Creme branco, banana-da-terra frita, calabresa, catupiry, cobertura de muçarela e orégano.",
+      "price": 48.0,
+      "prices": {
+        "pequena": 48.0,
+        "media": 52.0,
+        "grande": 65.0
+      },
+      "image": "/images/pizza007.svg",
+      "badge": "Especial",
+      "addons": []
+    },
+    {
+      "id": 29,
+      "name": "Pizza Chocolate com Morango",
+      "category": "pizzas",
+      "description": "Chocolate ao leite, chocolate branco e morango.",
+      "price": 38.0,
+      "prices": {
+        "pequena": 38.0,
+        "media": 43.0,
+        "grande": 55.0
+      },
+      "image": "/images/pizza009.svg",
+      "badge": "Doce",
+      "addons": []
+    },
+    {
+      "id": 30,
+      "name": "Pizza Brigadeiro",
+      "category": "pizzas",
+      "description": "Chocolate ao leite e chocolate granulado.",
+      "price": 38.0,
+      "prices": {
+        "pequena": 38.0,
+        "media": 43.0,
+        "grande": 55.0
+      },
+      "image": "/images/pizza009.svg",
+      "badge": "Doce",
+      "addons": []
+    },
+    {
+      "id": 31,
+      "name": "Pizza Abacaxi",
+      "category": "pizzas",
+      "description": "Abacaxi e chocolate branco.",
+      "price": 38.0,
+      "prices": {
+        "pequena": 38.0,
+        "media": 43.0,
+        "grande": 55.0
+      },
+      "image": "/images/pizza009.svg",
+      "badge": "Doce",
+      "addons": []
+    },
+    {
+      "id": 32,
+      "name": "Pizza Banana com Canela",
+      "category": "pizzas",
+      "description": "Banana, canela e chocolate branco.",
+      "price": 38.0,
+      "prices": {
+        "pequena": 38.0,
+        "media": 43.0,
+        "grande": 55.0
+      },
+      "image": "/images/pizza009.svg",
+      "badge": "Doce",
+      "addons": []
+    },
+    {
+      "id": 33,
+      "name": "Pizza Califórnia",
+      "category": "pizzas",
+      "description": "Chocolate branco, pêssego, banana, figo e abacaxi.",
+      "price": 38.0,
+      "prices": {
+        "pequena": 38.0,
+        "media": 43.0,
+        "grande": 55.0
+      },
+      "image": "/images/pizza009.svg",
+      "badge": "Doce",
+      "addons": []
+    },
+    {
+      "id": 34,
+      "name": "Pizza Paçoquinha",
+      "category": "pizzas",
+      "description": "Chocolate branco, paçoquinha de amendoim e leite condensado (opcional chocolate ao leite).",
+      "price": 38.0,
+      "prices": {
+        "pequena": 38.0,
+        "media": 43.0,
+        "grande": 55.0
+      },
+      "image": "/images/pizza009.svg",
+      "badge": "Doce",
+      "addons": []
+    },
+    {
+      "id": 35,
+      "name": "Pizza Prestígio",
+      "category": "pizzas",
+      "description": "Chocolate branco, coco ralado, leite condensado e chocolate granulado.",
+      "price": 38.0,
+      "prices": {
+        "pequena": 38.0,
+        "media": 43.0,
+        "grande": 55.0
+      },
+      "image": "/images/pizza009.svg",
+      "badge": "Doce",
+      "addons": []
+    },
+    {
+      "id": 36,
+      "name": "Pizza Romeu e Julieta",
+      "category": "pizzas",
+      "description": "Leite condensado, goiabada e muçarela.",
+      "price": 38.0,
+      "prices": {
+        "pequena": 38.0,
+        "media": 43.0,
+        "grande": 55.0
+      },
+      "image": "/images/pizza009.svg",
+      "badge": "Doce",
+      "addons": []
+    },
+    {
+      "id": 37,
+      "name": "1 - Misto Quente",
+      "category": "hamburgueres",
+      "description": "Pão, presunto e muçarela.",
+      "price": 6.5,
+      "image": "/images/x-burguer.webp",
+      "badge": "",
+      "addons": [
+        {
+          "name": "Hambúrguer",
+          "price": 6.0
+        },
+        {
+          "name": "Frango",
+          "price": 6.0
+        },
+        {
+          "name": "Bacon",
+          "price": 6.0
+        },
+        {
+          "name": "Calabresa",
+          "price": 4.0
+        },
+        {
+          "name": "Muçarela",
+          "price": 3.0
+        },
+        {
+          "name": "Presunto",
+          "price": 3.0
+        },
+        {
+          "name": "Salsicha",
+          "price": 2.0
+        },
+        {
+          "name": "Ovo",
+          "price": 2.0
+        },
+        {
+          "name": "Catupiry",
+          "price": 2.0
+        },
+        {
+          "name": "Cheddar",
+          "price": 2.0
+        },
+        {
+          "name": "Batata Palha",
+          "price": 1.5
+        },
+        {
+          "name": "Tomate",
+          "price": 1.0
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "name": "2 - X-Burguer",
+      "category": "hamburgueres",
+      "description": "Pão, hambúrguer, milho, batata palha, presunto e muçarela.",
+      "price": 14.0,
+      "image": "/images/x-burguer.webp",
+      "badge": "",
+      "addons": [
+        {
+          "name": "Hambúrguer",
+          "price": 6.0
+        },
+        {
+          "name": "Frango",
+          "price": 6.0
+        },
+        {
+          "name": "Bacon",
+          "price": 6.0
+        },
+        {
+          "name": "Calabresa",
+          "price": 4.0
+        },
+        {
+          "name": "Muçarela",
+          "price": 3.0
+        },
+        {
+          "name": "Presunto",
+          "price": 3.0
+        },
+        {
+          "name": "Salsicha",
+          "price": 2.0
+        },
+        {
+          "name": "Ovo",
+          "price": 2.0
+        },
+        {
+          "name": "Catupiry",
+          "price": 2.0
+        },
+        {
+          "name": "Cheddar",
+          "price": 2.0
+        },
+        {
+          "name": "Batata Palha",
+          "price": 1.5
+        },
+        {
+          "name": "Tomate",
+          "price": 1.0
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "name": "3 - X-Salada",
+      "category": "hamburgueres",
+      "description": "Pão, hambúrguer, presunto, muçarela, alface e tomate.",
+      "price": 16.0,
+      "image": "/images/x-salada.webp",
+      "badge": "",
+      "addons": [
+        {
+          "name": "Hambúrguer",
+          "price": 6.0
+        },
+        {
+          "name": "Frango",
+          "price": 6.0
+        },
+        {
+          "name": "Bacon",
+          "price": 6.0
+        },
+        {
+          "name": "Calabresa",
+          "price": 4.0
+        },
+        {
+          "name": "Muçarela",
+          "price": 3.0
+        },
+        {
+          "name": "Presunto",
+          "price": 3.0
+        },
+        {
+          "name": "Salsicha",
+          "price": 2.0
+        },
+        {
+          "name": "Ovo",
+          "price": 2.0
+        },
+        {
+          "name": "Catupiry",
+          "price": 2.0
+        },
+        {
+          "name": "Cheddar",
+          "price": 2.0
+        },
+        {
+          "name": "Batata Palha",
+          "price": 1.5
+        },
+        {
+          "name": "Tomate",
+          "price": 1.0
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "name": "4 - X-Egg",
+      "category": "hamburgueres",
+      "description": "Pão, hambúrguer, ovo, presunto, muçarela, milho, alface e tomate.",
+      "price": 17.0,
+      "image": "/images/x-salada-artesanal.webp",
+      "badge": "",
+      "addons": [
+        {
+          "name": "Hambúrguer",
+          "price": 6.0
+        },
+        {
+          "name": "Frango",
+          "price": 6.0
+        },
+        {
+          "name": "Bacon",
+          "price": 6.0
+        },
+        {
+          "name": "Calabresa",
+          "price": 4.0
+        },
+        {
+          "name": "Muçarela",
+          "price": 3.0
+        },
+        {
+          "name": "Presunto",
+          "price": 3.0
+        },
+        {
+          "name": "Salsicha",
+          "price": 2.0
+        },
+        {
+          "name": "Ovo",
+          "price": 2.0
+        },
+        {
+          "name": "Catupiry",
+          "price": 2.0
+        },
+        {
+          "name": "Cheddar",
+          "price": 2.0
+        },
+        {
+          "name": "Batata Palha",
+          "price": 1.5
+        },
+        {
+          "name": "Tomate",
+          "price": 1.0
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "name": "5 - X-Calabresa",
+      "category": "hamburgueres",
+      "description": "Pão, hambúrguer, calabresa, presunto, muçarela, ovo, batata palha, alface e tomate.",
+      "price": 20.0,
+      "image": "/images/x-calabresa.webp",
+      "badge": "",
+      "addons": [
+        {
+          "name": "Hambúrguer",
+          "price": 6.0
+        },
+        {
+          "name": "Frango",
+          "price": 6.0
+        },
+        {
+          "name": "Bacon",
+          "price": 6.0
+        },
+        {
+          "name": "Calabresa",
+          "price": 4.0
+        },
+        {
+          "name": "Muçarela",
+          "price": 3.0
+        },
+        {
+          "name": "Presunto",
+          "price": 3.0
+        },
+        {
+          "name": "Salsicha",
+          "price": 2.0
+        },
+        {
+          "name": "Ovo",
+          "price": 2.0
+        },
+        {
+          "name": "Catupiry",
+          "price": 2.0
+        },
+        {
+          "name": "Cheddar",
+          "price": 2.0
+        },
+        {
+          "name": "Batata Palha",
+          "price": 1.5
+        },
+        {
+          "name": "Tomate",
+          "price": 1.0
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "name": "6 - X-Bacon",
+      "category": "hamburgueres",
+      "description": "Pão, hambúrguer, presunto, muçarela, ovo, batata palha, bacon, calabresa, alface e tomate.",
+      "price": 22.0,
+      "image": "/images/x-bacon-artesanal.webp",
+      "badge": "Mais Pedido",
+      "addons": [
+        {
+          "name": "Hambúrguer",
+          "price": 6.0
+        },
+        {
+          "name": "Frango",
+          "price": 6.0
+        },
+        {
+          "name": "Bacon",
+          "price": 6.0
+        },
+        {
+          "name": "Calabresa",
+          "price": 4.0
+        },
+        {
+          "name": "Muçarela",
+          "price": 3.0
+        },
+        {
+          "name": "Presunto",
+          "price": 3.0
+        },
+        {
+          "name": "Salsicha",
+          "price": 2.0
+        },
+        {
+          "name": "Ovo",
+          "price": 2.0
+        },
+        {
+          "name": "Catupiry",
+          "price": 2.0
+        },
+        {
+          "name": "Cheddar",
+          "price": 2.0
+        },
+        {
+          "name": "Batata Palha",
+          "price": 1.5
+        },
+        {
+          "name": "Tomate",
+          "price": 1.0
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "name": "7 - X-Frango",
+      "category": "hamburgueres",
+      "description": "Pão, filé de frango, presunto, muçarela, milho, alface e tomate.",
+      "price": 20.0,
+      "image": "/images/x-salada-artesanal.webp",
+      "badge": "",
+      "addons": [
+        {
+          "name": "Hambúrguer",
+          "price": 6.0
+        },
+        {
+          "name": "Frango",
+          "price": 6.0
+        },
+        {
+          "name": "Bacon",
+          "price": 6.0
+        },
+        {
+          "name": "Calabresa",
+          "price": 4.0
+        },
+        {
+          "name": "Muçarela",
+          "price": 3.0
+        },
+        {
+          "name": "Presunto",
+          "price": 3.0
+        },
+        {
+          "name": "Salsicha",
+          "price": 2.0
+        },
+        {
+          "name": "Ovo",
+          "price": 2.0
+        },
+        {
+          "name": "Catupiry",
+          "price": 2.0
+        },
+        {
+          "name": "Cheddar",
+          "price": 2.0
+        },
+        {
+          "name": "Batata Palha",
+          "price": 1.5
+        },
+        {
+          "name": "Tomate",
+          "price": 1.0
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "name": "8 - X-Frango Especial",
+      "category": "hamburgueres",
+      "description": "Pão, filé de frango, presunto, muçarela, ovo, batata palha, bacon, milho, alface e tomate.",
+      "price": 23.0,
+      "image": "/images/x-duplo-artesanal.webp",
+      "badge": "",
+      "addons": [
+        {
+          "name": "Hambúrguer",
+          "price": 6.0
+        },
+        {
+          "name": "Frango",
+          "price": 6.0
+        },
+        {
+          "name": "Bacon",
+          "price": 6.0
+        },
+        {
+          "name": "Calabresa",
+          "price": 4.0
+        },
+        {
+          "name": "Muçarela",
+          "price": 3.0
+        },
+        {
+          "name": "Presunto",
+          "price": 3.0
+        },
+        {
+          "name": "Salsicha",
+          "price": 2.0
+        },
+        {
+          "name": "Ovo",
+          "price": 2.0
+        },
+        {
+          "name": "Catupiry",
+          "price": 2.0
+        },
+        {
+          "name": "Cheddar",
+          "price": 2.0
+        },
+        {
+          "name": "Batata Palha",
+          "price": 1.5
+        },
+        {
+          "name": "Tomate",
+          "price": 1.0
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "name": "9 - X-Bagunça",
+      "category": "hamburgueres",
+      "description": "Pão, hambúrguer, salsicha, presunto, muçarela, ovo, bacon, milho, batata palha, alface e tomate.",
+      "price": 25.0,
+      "image": "/images/x-trio-burguer.webp",
+      "badge": "",
+      "addons": [
+        {
+          "name": "Hambúrguer",
+          "price": 6.0
+        },
+        {
+          "name": "Frango",
+          "price": 6.0
+        },
+        {
+          "name": "Bacon",
+          "price": 6.0
+        },
+        {
+          "name": "Calabresa",
+          "price": 4.0
+        },
+        {
+          "name": "Muçarela",
+          "price": 3.0
+        },
+        {
+          "name": "Presunto",
+          "price": 3.0
+        },
+        {
+          "name": "Salsicha",
+          "price": 2.0
+        },
+        {
+          "name": "Ovo",
+          "price": 2.0
+        },
+        {
+          "name": "Catupiry",
+          "price": 2.0
+        },
+        {
+          "name": "Cheddar",
+          "price": 2.0
+        },
+        {
+          "name": "Batata Palha",
+          "price": 1.5
+        },
+        {
+          "name": "Tomate",
+          "price": 1.0
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "name": "10 - X-Baiano",
+      "category": "hamburgueres",
+      "description": "Pão, hambúrguer, filé de frango, calabresa, presunto, muçarela, ovo, salsicha, batata palha, bacon, cheddar, pimenta calabresa, milho, alface e tomate.",
+      "price": 28.0,
+      "image": "/images/x-trio-artesanal.webp",
+      "badge": "Especial",
+      "addons": [
+        {
+          "name": "Hambúrguer",
+          "price": 6.0
+        },
+        {
+          "name": "Frango",
+          "price": 6.0
+        },
+        {
+          "name": "Bacon",
+          "price": 6.0
+        },
+        {
+          "name": "Calabresa",
+          "price": 4.0
+        },
+        {
+          "name": "Muçarela",
+          "price": 3.0
+        },
+        {
+          "name": "Presunto",
+          "price": 3.0
+        },
+        {
+          "name": "Salsicha",
+          "price": 2.0
+        },
+        {
+          "name": "Ovo",
+          "price": 2.0
+        },
+        {
+          "name": "Catupiry",
+          "price": 2.0
+        },
+        {
+          "name": "Cheddar",
+          "price": 2.0
+        },
+        {
+          "name": "Batata Palha",
+          "price": 1.5
+        },
+        {
+          "name": "Tomate",
+          "price": 1.0
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "name": "11 - X-Tudo",
+      "category": "hamburgueres",
+      "description": "Pão, 2 hambúrgueres, filé de frango, calabresa, presunto, muçarela, ovo, salsicha, batata palha, bacon, catupiry, cheddar, milho, alface e tomate.",
+      "price": 36.0,
+      "image": "/images/x-tudao.webp",
+      "badge": "Completo",
+      "addons": [
+        {
+          "name": "Hambúrguer",
+          "price": 6.0
+        },
+        {
+          "name": "Frango",
+          "price": 6.0
+        },
+        {
+          "name": "Bacon",
+          "price": 6.0
+        },
+        {
+          "name": "Calabresa",
+          "price": 4.0
+        },
+        {
+          "name": "Muçarela",
+          "price": 3.0
+        },
+        {
+          "name": "Presunto",
+          "price": 3.0
+        },
+        {
+          "name": "Salsicha",
+          "price": 2.0
+        },
+        {
+          "name": "Ovo",
+          "price": 2.0
+        },
+        {
+          "name": "Catupiry",
+          "price": 2.0
+        },
+        {
+          "name": "Cheddar",
+          "price": 2.0
+        },
+        {
+          "name": "Batata Palha",
+          "price": 1.5
+        },
+        {
+          "name": "Tomate",
+          "price": 1.0
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "name": "Batata Frita Simples (200g)",
+      "category": "batatas",
+      "description": "Batata frita simples crocante — porção de 200g.",
+      "price": 15.0,
+      "image": "/images/batata-frita-tradicional-m.webp",
+      "badge": "",
+      "addons": []
+    },
+    {
+      "id": 49,
+      "name": "Batata Frita Especial (200g)",
+      "category": "batatas",
+      "description": "Porção de 200g. Acompanha cheddar, bacon e calabresa.",
+      "price": 20.0,
+      "image": "/images/batata-frita-recheada-m.webp",
+      "badge": "",
+      "addons": []
+    },
+    {
+      "id": 50,
+      "name": "Batata Frita Simples (300g)",
+      "category": "batatas",
+      "description": "Batata frita simples crocante — porção de 300g.",
+      "price": 17.0,
+      "image": "/images/batata-frita-tradicional-m.webp",
+      "badge": "",
+      "addons": []
+    },
+    {
+      "id": 51,
+      "name": "Batata Frita Especial (300g)",
+      "category": "batatas",
+      "description": "Porção de 300g. Acompanha cheddar, bacon e calabresa.",
+      "price": 23.0,
+      "image": "/images/batata-frita-recheada-m.webp",
+      "badge": "Mais Pedida",
+      "addons": []
+    },
+    {
+      "id": 52,
+      "name": "Batata Frita Simples (500g)",
+      "category": "batatas",
+      "description": "Batata frita simples crocante — porção grande de 500g.",
+      "price": 30.0,
+      "image": "/images/batata-frita-tradicional-g.webp",
+      "badge": "",
+      "addons": []
+    },
+    {
+      "id": 53,
+      "name": "Batata Frita Especial (500g)",
+      "category": "batatas",
+      "description": "Porção grande de 500g. Acompanha cheddar, bacon e calabresa.",
+      "price": 40.0,
+      "image": "/images/batata-frita-recheada-g.webp",
+      "badge": "Família",
+      "addons": []
+    },
+    {
+      "id": 54,
+      "name": "Coca-Cola 1.5L",
+      "category": "bebidas",
+      "description": "Refrigerante Coca-Cola 1.5L bem gelado.",
+      "price": 12.0,
+      "image": "/images/coca-cola-1-5l.webp",
+      "badge": "",
+      "addons": []
+    },
+    {
+      "id": 55,
+      "name": "Guaraná Antarctica 1.5L",
+      "category": "bebidas",
+      "description": "Refrigerante Guaraná Antarctica 1.5L bem gelado.",
+      "price": 12.0,
+      "image": "/images/guarana-1-5l.webp",
+      "badge": "",
+      "addons": []
+    },
+    {
+      "id": 56,
+      "name": "Pepsi 1.5L",
+      "category": "bebidas",
+      "description": "Refrigerante Pepsi 1.5L bem gelado.",
+      "price": 11.0,
+      "image": "/images/bebida001.png",
+      "badge": "",
+      "addons": []
+    },
+    {
+      "id": 57,
+      "name": "Coca-Cola Lata 350ml",
+      "category": "bebidas",
+      "description": "Refrigerante Coca-Cola lata 350ml gelada.",
+      "price": 6.0,
+      "image": "/images/coca-cola-lata.webp",
+      "badge": "",
+      "addons": []
+    },
+    {
+      "id": 58,
+      "name": "Suco de Laranja 500ml",
+      "category": "bebidas",
+      "description": "Suco de laranja fresquinho 500ml.",
+      "price": 10.0,
+      "image": "/images/bebida-suco.svg",
+      "badge": "",
+      "addons": []
+    },
+    {
+      "id": 59,
+      "name": "Água Mineral 500ml",
+      "category": "bebidas",
+      "description": "Água mineral sem gás garrafa 500ml.",
+      "price": 3.5,
+      "image": "/images/bebida-agua.svg",
+      "badge": "",
+      "addons": []
+    }
+  ]
+}

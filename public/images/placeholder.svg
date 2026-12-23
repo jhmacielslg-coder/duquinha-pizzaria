@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1f2937" />
+      <stop offset="100%" stop-color="#111827" />
+    </linearGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#cardBg)" />
+  <circle cx="300" cy="175" r="64" fill="#ea580c" fill-opacity="0.15" />
+  <path d="M265 170c0-17.5 15.6-30 35-30s35 12.5 35 30h-70zm-4 12h78a6 6 0 0 1 0 12h-78a6 6 0 0 1 0-12zm5 19h68v5c0 8.3-6.7 15-15 15h-38c-8.3 0-15-6.7-15-15v-5z" fill="#ea580c"/>
+  <text x="300" y="285" text-anchor="middle" fill="#9ca3af" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="600">Foto do Produto (600x400)</text>
+</svg>
