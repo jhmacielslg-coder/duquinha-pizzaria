@@ -139,7 +139,7 @@
         "media": 42.0,
         "grande": 52.0
       },
-      "image": "/images/pizza001.svg",
+      "image": "/images/pizza-mucarela.webp",
       "badge": "Clássica",
       "addons": []
     },
@@ -154,7 +154,7 @@
         "media": 42.0,
         "grande": 52.0
       },
-      "image": "/images/pizza004.svg",
+      "image": "/images/pizza-marguerita.webp",
       "badge": "Clássica",
       "addons": []
     },
@@ -169,7 +169,7 @@
         "media": 42.0,
         "grande": 52.0
       },
-      "image": "/images/pizza005.svg",
+      "image": "/images/pizza-presunto.webp",
       "badge": "",
       "addons": []
     },
@@ -184,7 +184,7 @@
         "media": 42.0,
         "grande": 52.0
       },
-      "image": "/images/pizza001.svg",
+      "image": "/images/pizza-quatro-queijos.webp",
       "badge": "",
       "addons": []
     },
@@ -199,7 +199,7 @@
         "media": 45.0,
         "grande": 58.0
       },
-      "image": "/images/pizza002.svg",
+      "image": "/images/pizza-calabresa-caprichada.webp",
       "badge": "Mais Pedida",
       "addons": []
     },
@@ -214,7 +214,7 @@
         "media": 45.0,
         "grande": 58.0
       },
-      "image": "/images/pizza006.svg",
+      "image": "/images/pizza-calabresa-caprichada.webp",
       "badge": "",
       "addons": []
     },
@@ -229,7 +229,7 @@
         "media": 45.0,
         "grande": 58.0
       },
-      "image": "/images/pizza002.svg",
+      "image": "/images/pizza-calabresa-caprichada.webp",
       "badge": "",
       "addons": []
     },
@@ -244,7 +244,7 @@
         "media": 45.0,
         "grande": 58.0
       },
-      "image": "/images/pizza008.svg",
+      "image": "/images/pizza-bacon.webp",
       "badge": "",
       "addons": []
     },
@@ -259,7 +259,7 @@
         "media": 45.0,
         "grande": 58.0
       },
-      "image": "/images/pizza005.svg",
+      "image": "/images/pizza-portuguesa.webp",
       "badge": "Tradicional",
       "addons": []
     },
@@ -274,7 +274,7 @@
         "media": 45.0,
         "grande": 58.0
       },
-      "image": "/images/pizza003.svg",
+      "image": "/images/pizza-frango-com-cheddar.webp",
       "badge": "",
       "addons": []
     },
@@ -289,7 +289,7 @@
         "media": 45.0,
         "grande": 58.0
       },
-      "image": "/images/pizza003.svg",
+      "image": "/images/pizza-frango-com-cheddar.webp",
       "badge": "Mais Pedida",
       "addons": []
     },
@@ -304,7 +304,7 @@
         "media": 45.0,
         "grande": 58.0
       },
-      "image": "/images/pizza003.svg",
+      "image": "/images/pizza-frango-com-cheddar.webp",
       "badge": "",
       "addons": []
     },
@@ -319,7 +319,7 @@
         "media": 45.0,
         "grande": 58.0
       },
-      "image": "/images/pizza003.svg",
+      "image": "/images/pizza-frango-com-cheddar.webp",
       "badge": "",
       "addons": []
     },
@@ -334,7 +334,7 @@
         "media": 48.0,
         "grande": 60.0
       },
-      "image": "/images/pizza005.svg",
+      "image": "/images/pizza-lombo-ao-creme.webp",
       "badge": "",
       "addons": []
     },
@@ -349,7 +349,7 @@
         "media": 48.0,
         "grande": 60.0
       },
-      "image": "/images/pizza007.svg",
+      "image": "/images/pizza-lombo-provolone.webp",
       "badge": "",
       "addons": []
     },
@@ -364,7 +364,7 @@
         "media": 48.0,
         "grande": 60.0
       },
-      "image": "/images/pizza005.svg",
+      "image": "/images/pizza-lombo-ao-creme.webp",
       "badge": "",
       "addons": []
     },
@@ -379,7 +379,7 @@
         "media": 48.0,
         "grande": 60.0
       },
-      "image": "/images/pizza008.svg",
+      "image": "/images/pizza-bacon.webp",
       "badge": "Especial da Casa",
       "addons": []
     },
@@ -394,7 +394,7 @@
         "media": 48.0,
         "grande": 60.0
       },
-      "image": "/images/pizza006.svg",
+      "image": "/images/pizza-bacon.webp",
       "badge": "",
       "addons": []
     },
@@ -409,7 +409,7 @@
         "media": 48.0,
         "grande": 60.0
       },
-      "image": "/images/pizza003.svg",
+      "image": "/images/pizza-strogonoff-de-frango.webp",
       "badge": "",
       "addons": []
     },
@@ -424,7 +424,7 @@
         "media": 48.0,
         "grande": 60.0
       },
-      "image": "/images/pizza007.svg",
+      "image": "/images/pizza-quatro-queijos.webp",
       "badge": "Especial",
       "addons": []
     },
@@ -439,7 +439,7 @@
         "media": 48.0,
         "grande": 60.0
       },
-      "image": "/images/pizza005.svg",
+      "image": "/images/pizza-atum.webp",
       "badge": "",
       "addons": []
     },
@@ -454,7 +454,7 @@
         "media": 48.0,
         "grande": 60.0
       },
-      "image": "/images/pizza005.svg",
+      "image": "/images/pizza-atum.webp",
       "badge": "",
       "addons": []
     },
@@ -469,7 +469,7 @@
         "media": 48.0,
         "grande": 60.0
       },
-      "image": "/images/pizza004.svg",
+      "image": "/images/pizza-marguerita.webp",
       "badge": "",
       "addons": []
     },
@@ -484,7 +484,7 @@
         "media": 52.0,
         "grande": 65.0
       },
-      "image": "/images/pizza008.svg",
+      "image": "/images/pizza-carne-seca.webp",
       "badge": "Especial",
       "addons": []
     },
@@ -499,7 +499,7 @@
         "media": 52.0,
         "grande": 65.0
       },
-      "image": "/images/pizza008.svg",
+      "image": "/images/pizza-gaucha.webp",
       "badge": "Especial",
       "addons": []
     },
@@ -514,7 +514,7 @@
         "media": 52.0,
         "grande": 65.0
       },
-      "image": "/images/pizza008.svg",
+      "image": "/images/pizza-corumbaense.webp",
       "badge": "Especial",
       "addons": []
     },
@@ -529,7 +529,7 @@
         "media": 52.0,
         "grande": 65.0
       },
-      "image": "/images/pizza008.svg",
+      "image": "/images/pizza-carne-seca.webp",
       "badge": "Especial",
       "addons": []
     },
@@ -544,7 +544,7 @@
         "media": 52.0,
         "grande": 65.0
       },
-      "image": "/images/pizza007.svg",
+      "image": "/images/pizza-pantaneira.webp",
       "badge": "Especial",
       "addons": []
     },
@@ -559,7 +559,7 @@
         "media": 43.0,
         "grande": 55.0
       },
-      "image": "/images/pizza009.svg",
+      "image": "/images/pizza-chocolate-com-morango.webp",
       "badge": "Doce",
       "addons": []
     },
@@ -574,7 +574,7 @@
         "media": 43.0,
         "grande": 55.0
       },
-      "image": "/images/pizza009.svg",
+      "image": "/images/pizza-brigadeiro.webp",
       "badge": "Doce",
       "addons": []
     },
@@ -589,7 +589,7 @@
         "media": 43.0,
         "grande": 55.0
       },
-      "image": "/images/pizza009.svg",
+      "image": "/images/pizza-abacaxi.webp",
       "badge": "Doce",
       "addons": []
     },
@@ -604,7 +604,7 @@
         "media": 43.0,
         "grande": 55.0
       },
-      "image": "/images/pizza009.svg",
+      "image": "/images/pizza-banana-com-canela.webp",
       "badge": "Doce",
       "addons": []
     },
@@ -619,7 +619,7 @@
         "media": 43.0,
         "grande": 55.0
       },
-      "image": "/images/pizza009.svg",
+      "image": "/images/pizza-california.webp",
       "badge": "Doce",
       "addons": []
     },
@@ -634,7 +634,7 @@
         "media": 43.0,
         "grande": 55.0
       },
-      "image": "/images/pizza009.svg",
+      "image": "/images/pizza-pacoquinha.webp",
       "badge": "Doce",
       "addons": []
     },
@@ -649,7 +649,7 @@
         "media": 43.0,
         "grande": 55.0
       },
-      "image": "/images/pizza009.svg",
+      "image": "/images/pizza-prestigio.webp",
       "badge": "Doce",
       "addons": []
     },
@@ -664,7 +664,7 @@
         "media": 43.0,
         "grande": 55.0
       },
-      "image": "/images/pizza009.svg",
+      "image": "/images/pizza-romeu-e-julieta.webp",
       "badge": "Doce",
       "addons": []
     },
@@ -674,7 +674,7 @@
       "category": "hamburgueres",
       "description": "Pão, presunto e muçarela.",
       "price": 6.5,
-      "image": "/images/x-burguer.webp",
+      "image": "/images/lanche-01-misto-quente.webp",
       "badge": "",
       "addons": [
         {
@@ -733,7 +733,7 @@
       "category": "hamburgueres",
       "description": "Pão, hambúrguer, milho, batata palha, presunto e muçarela.",
       "price": 14.0,
-      "image": "/images/x-burguer.webp",
+      "image": "/images/lanche-02-x-burguer.webp",
       "badge": "",
       "addons": [
         {
@@ -792,7 +792,7 @@
       "category": "hamburgueres",
       "description": "Pão, hambúrguer, presunto, muçarela, alface e tomate.",
       "price": 16.0,
-      "image": "/images/x-salada.webp",
+      "image": "/images/lanche-03-x-salada.webp",
       "badge": "",
       "addons": [
         {
@@ -851,7 +851,7 @@
       "category": "hamburgueres",
       "description": "Pão, hambúrguer, ovo, presunto, muçarela, milho, alface e tomate.",
       "price": 17.0,
-      "image": "/images/x-salada-artesanal.webp",
+      "image": "/images/lanche-04-x-egg.webp",
       "badge": "",
       "addons": [
         {
@@ -910,7 +910,7 @@
       "category": "hamburgueres",
       "description": "Pão, hambúrguer, calabresa, presunto, muçarela, ovo, batata palha, alface e tomate.",
       "price": 20.0,
-      "image": "/images/x-calabresa.webp",
+      "image": "/images/lanche-05-x-calabresa.webp",
       "badge": "",
       "addons": [
         {
@@ -969,7 +969,7 @@
       "category": "hamburgueres",
       "description": "Pão, hambúrguer, presunto, muçarela, ovo, batata palha, bacon, calabresa, alface e tomate.",
       "price": 22.0,
-      "image": "/images/x-bacon-artesanal.webp",
+      "image": "/images/lanche-06-x-bacon.webp",
       "badge": "Mais Pedido",
       "addons": [
         {
@@ -1028,7 +1028,7 @@
       "category": "hamburgueres",
       "description": "Pão, filé de frango, presunto, muçarela, milho, alface e tomate.",
       "price": 20.0,
-      "image": "/images/x-salada-artesanal.webp",
+      "image": "/images/lanche-07-x-frango.webp",
       "badge": "",
       "addons": [
         {
@@ -1087,7 +1087,7 @@
       "category": "hamburgueres",
       "description": "Pão, filé de frango, presunto, muçarela, ovo, batata palha, bacon, milho, alface e tomate.",
       "price": 23.0,
-      "image": "/images/x-duplo-artesanal.webp",
+      "image": "/images/lanche-08-x-frango-especial.webp",
       "badge": "",
       "addons": [
         {
@@ -1146,7 +1146,7 @@
       "category": "hamburgueres",
       "description": "Pão, hambúrguer, salsicha, presunto, muçarela, ovo, bacon, milho, batata palha, alface e tomate.",
       "price": 25.0,
-      "image": "/images/x-trio-burguer.webp",
+      "image": "/images/lanche-09-x-bagunca.webp",
       "badge": "",
       "addons": [
         {
@@ -1205,7 +1205,7 @@
       "category": "hamburgueres",
       "description": "Pão, hambúrguer, filé de frango, calabresa, presunto, muçarela, ovo, salsicha, batata palha, bacon, cheddar, pimenta calabresa, milho, alface e tomate.",
       "price": 28.0,
-      "image": "/images/x-trio-artesanal.webp",
+      "image": "/images/lanche-10-x-baiano.webp",
       "badge": "Especial",
       "addons": [
         {
@@ -1264,7 +1264,7 @@
       "category": "hamburgueres",
       "description": "Pão, 2 hambúrgueres, filé de frango, calabresa, presunto, muçarela, ovo, salsicha, batata palha, bacon, catupiry, cheddar, milho, alface e tomate.",
       "price": 36.0,
-      "image": "/images/x-tudao.webp",
+      "image": "/images/lanche-11-x-tudo.webp",
       "badge": "Completo",
       "addons": [
         {
@@ -1323,7 +1323,7 @@
       "category": "batatas",
       "description": "Batata frita simples crocante — porção de 200g.",
       "price": 15.0,
-      "image": "/images/batata-frita-tradicional-m.webp",
+      "image": "/images/batata-simples-200g.webp",
       "badge": "",
       "addons": []
     },
@@ -1333,7 +1333,7 @@
       "category": "batatas",
       "description": "Porção de 200g. Acompanha cheddar, bacon e calabresa.",
       "price": 20.0,
-      "image": "/images/batata-frita-recheada-m.webp",
+      "image": "/images/batata-especial-200g.webp",
       "badge": "",
       "addons": []
     },
@@ -1343,7 +1343,7 @@
       "category": "batatas",
       "description": "Batata frita simples crocante — porção de 300g.",
       "price": 17.0,
-      "image": "/images/batata-frita-tradicional-m.webp",
+      "image": "/images/batata-simples-300g.webp",
       "badge": "",
       "addons": []
     },
@@ -1353,7 +1353,7 @@
       "category": "batatas",
       "description": "Porção de 300g. Acompanha cheddar, bacon e calabresa.",
       "price": 23.0,
-      "image": "/images/batata-frita-recheada-m.webp",
+      "image": "/images/batata-especial-300g.webp",
       "badge": "Mais Pedida",
       "addons": []
     },
@@ -1363,7 +1363,7 @@
       "category": "batatas",
       "description": "Batata frita simples crocante — porção grande de 500g.",
       "price": 30.0,
-      "image": "/images/batata-frita-tradicional-g.webp",
+      "image": "/images/batata-simples-500g.webp",
       "badge": "",
       "addons": []
     },
@@ -1373,7 +1373,7 @@
       "category": "batatas",
       "description": "Porção grande de 500g. Acompanha cheddar, bacon e calabresa.",
       "price": 40.0,
-      "image": "/images/batata-frita-recheada-g.webp",
+      "image": "/images/batata-especial-500g.webp",
       "badge": "Família",
       "addons": []
     },
@@ -1403,7 +1403,7 @@
       "category": "bebidas",
       "description": "Refrigerante Pepsi 1.5L bem gelado.",
       "price": 11.0,
-      "image": "/images/bebida001.png",
+      "image": "/images/pepsi-1-5l.webp",
       "badge": "",
       "addons": []
     },
@@ -1423,7 +1423,7 @@
       "category": "bebidas",
       "description": "Suco de laranja fresquinho 500ml.",
       "price": 10.0,
-      "image": "/images/bebida-suco.svg",
+      "image": "/images/suco-de-laranja-500ml.webp",
       "badge": "",
       "addons": []
     },
@@ -1433,7 +1433,7 @@
       "category": "bebidas",
       "description": "Água mineral sem gás garrafa 500ml.",
       "price": 3.5,
-      "image": "/images/bebida-agua.svg",
+      "image": "/images/agua-mineral-500ml.webp",
       "badge": "",
       "addons": []
     }
