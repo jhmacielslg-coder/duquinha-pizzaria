@@ -812,10 +812,9 @@ function renderSecondFlavors() {
   pizzas.forEach((sabor) => {
     const precoSabor = sabor.prices[selectedSize];
     if (precoSabor === undefined) return;
-    const precoMetade = precoSabor / 2;
     const opt = document.createElement('option');
     opt.value = sabor.id;
-    opt.textContent = `1/2 ${sabor.name} (metade: ${formatPrice(precoMetade)})`;
+    opt.textContent = `1/2 ${sabor.name}`;
     select.appendChild(opt);
   });
 }
